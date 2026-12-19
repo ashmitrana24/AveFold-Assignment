@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Ashmit Rana · Personal Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" id="card">
+    <button class="follow" id="follow" type="button" aria-label="Follow" title="Follow" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="plus-horizontal" d="M5 12h14"/>
+        <path class="plus-vertical" d="M12 5v14"/>
+        <path class="check" d="m5 12 5 5 9-10"/>
+      </svg>
+    </button>
+    <div class="sky" aria-hidden="true">
+      <svg viewBox="0 0 460 240" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="cloudFill" x2=".2" y2="1">
+            <stop stop-color="#fff0cf"/>
+            <stop offset=".55" stop-color="#ffe0b8"/>
+            <stop offset="1" stop-color="#f8b497"/>
+          </linearGradient>
+          <filter id="cloudSoft" x="-15%" y="-20%" width="130%" height="140%">
+            <feGaussianBlur stdDeviation="1.8"/>
+          </filter>
+        </defs>
+        <g class="cloud-far" filter="url(#cloudSoft)">
+          <path d="M95 158c-6-13 5-23 20-25 4-13 17-20 32-19 1-17 15-29 32-31 3-17 15-27 30-27 7-15 16-23 27-22 15 2 20 15 24 28 15 2 24 11 27 22 19-6 34 3 39 19 18 2 29 13 30 27 18 4 30 16 28 29-3 17-24 25-48 23H125c-14-4-24-11-30-27z" fill="url(#cloudFill)"/>
+          <path d="M175 128c13-14 29-17 44-10 10-17 32-20 48-7 17-6 34 2 40 17-13 10-30 12-48 7-16 10-36 11-52 1-12 3-23 0-32-8z" fill="#ffe9c8" opacity=".6"/>
+        </g>
+      </svg>
+    </div>
+    <div class="content">
+      <button class="avatar" id="avatar" type="button" data-style="0" data-expression="0" aria-label="Change avatar style" title="Change avatar style">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="skin" x2=".8" y2="1">
+              <stop stop-color="#e9a373"/><stop offset="1" stop-color="#bc6c4d"/>
+            </linearGradient>
+            <linearGradient id="hair" x2=".7" y2="1">
+              <stop stop-color="#50302d"/><stop offset="1" stop-color="#2e2024"/>
+            </linearGradient>
+          </defs>
+          <circle class="avatar-bg" cx="60" cy="60" r="60" fill="#ffc2a2"/>
+          <path class="shirt" d="M8 124c4-23 20-34 38-37h28c20 4 34 16 39 37z" fill="#42696a"/>
+          <path d="m25 98 11-7 25 33H46z" fill="#c45d3f"/>
+          <path d="M43 88l17 16 17-16-7-7H50z" fill="#f5b18a"/>
+          <path d="M46 81v13q14 15 28 0V81" fill="#ba6d50"/>
+          <g class="face-move">
+            <ellipse cx="29" cy="59" rx="6" ry="9" fill="#c77b56"/>
+            <ellipse cx="91" cy="59" rx="6" ry="9" fill="#c77b56"/>
+            <path d="M29 43c1-22 15-31 31-31s30 9 31 31v21c0 22-15 33-31 33S29 85 29 64z" fill="url(#skin)"/>
+            <g fill="url(#hair)">
+              <path class="hair-style hair-0" d="M28 56c-6-13-7-27 2-36 1-8 13-14 24-13 10-7 24-4 31 3 14 2 20 15 16 29l-9 17-3-19c-12 1-23-4-31-11-5 9-17 15-27 16z"/>
+              <path class="hair-style hair-1" d="M27 56c-5-13-5-26 3-35C39 8 58 5 72 9c18 1 28 13 28 28l-9 19-2-16c-14-1-25-7-32-16-4 9-13 17-25 20z"/>
+              <path class="hair-style hair-2" d="M28 56c-8-12-7-26 0-33-3-8 6-14 13-12 5-9 16-10 24-5 10-6 21 0 24 7 12 1 17 15 11 25l-9 18-3-17c-15 2-27-3-37-12-4 9-11 15-19 17z"/>
+            </g>
+            <path d="M37 49q8-5 16-1M67 48q8-4 16 1" fill="none" stroke="#61372d" stroke-width="3" stroke-linecap="round"/>
+            <g class="eyelid">
+              <g class="eyes-move">
+                <ellipse cx="46" cy="58" rx="5.5" ry="6.5" fill="#39262a"/>
+                <ellipse cx="74" cy="58" rx="5.5" ry="6.5" fill="#39262a"/>
+                <circle cx="48" cy="56" r="1.7" fill="#ffe4c7"/>
+                <circle cx="76" cy="56" r="1.7" fill="#ffe4c7"/>
+              </g>
+            </g>
+            <g fill="none" stroke="#372b2b" stroke-width="3.2" stroke-linecap="round">
+              <circle cx="45" cy="59" r="11"/><circle cx="75" cy="59" r="11"/>
+              <path d="M56 58q4-4 8 0M34 56l-5-3m57 3 5-3"/>
+            </g>
+            <path d="M59 59l-3 10q3 3 7 0" fill="none" stroke="#a85c43" stroke-width="2" stroke-linecap="round"/>
+            <ellipse cx="38" cy="71" rx="6" ry="3" fill="#e88b73" opacity=".7"/>
+            <ellipse cx="82" cy="71" rx="6" ry="3" fill="#e88b73" opacity=".7"/>
+            <g stroke="#713b34" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path class="mouth mouth-0" d="M50 76q10 10 20 0" fill="none"/>
+              <path class="mouth mouth-1" d="M50 75q10 5 20 0q-2 12-10 12t-10-12z" fill="#803e37"/>
+              <path class="mouth mouth-2" d="M53 78q7 4 15-1" fill="none"/>
+            </g>
+          </g>
+        </svg>
+      </button>
+      <h1>Ashmit Rana</h1>
+      <p class="role">Product Designer</p>
+      <p class="bio">Product Designer who focuses on simplicity &amp; usability.</p>
+      <section class="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Technical skills</h2>
+        <ul class="skill-list">
+          <li>Figma <small>Design</small></li>
+          <li>HTML/CSS <small>Web</small></li>
+          <li>JavaScript <small>Scripting</small></li>
+        </ul>
+      </section>
+      <div class="tools">
+        <button class="tool" id="theme" type="button" aria-label="Switch to dark mode">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon-icon" d="M20 15.5A8.5 8.5 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5z"/><g class="sun-icon"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg>
+          <span id="theme-label">Dark mode</span>
+        </button>
+        <button class="tool" id="copy" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+          <span id="copy-label">Copy email</span>
+        </button>
+        <button class="tool" id="about" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
+          <span>About</span>
+        </button>
+      </div>
+      <div class="notice" id="notice" role="status" aria-live="polite"></div>
+    </div>
+  </main>
+  <dialog id="about-dialog" aria-labelledby="about-title">
+    <h2 id="about-title">About Ashmit</h2>
+    <p>I’m a product designer working with Figma, HTML/CSS, and JavaScript to bring user-centered ideas to life.</p>
+    <p>Contact · ashmit.rana2019@gmail.com</p>
+    <button class="close" id="close" type="button">Close</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
